@@ -1,0 +1,41 @@
+body {
+  background: #f0d6f0;
+  font-family: Arial, sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+.container {
+  display: grid;
+  grid-template-columns: repeat(4, 120px);
+  gap: 20px;
+  background: white;
+  padding: 20px;
+}
+
+.box {
+  width: 120px;
+  height: 120px;
+  background: purple;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  justify-content: flex-start;
+  padding: 5px;
+  gap: 5px;
+  border: 1px solid black;
+}
+
+.item {
+  width: 20px;
+  height: 20px;
+  background: orange;
+}
+
+/* Qo‘shimcha klasslar */
+.col { flex-direction: column; }
+.center { justify-content: center; }
+.end { justify-content: flex-end; }
+.space { justify-content: space-between; }
